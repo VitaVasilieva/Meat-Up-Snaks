@@ -1,0 +1,99 @@
+.title {
+  font-size: 64px;
+  margin: 25px 0;
+}
+.containerFlex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.containerBag {
+  display: grid;
+  grid-template-columns: 50px 150px 150px 150px 200px 200px;
+
+  gap: 20px;
+  justify-items: center;
+  align-items: center;
+  margin-bottom: 20px;
+  border: 2px solid;
+  border-color: #ebebeb;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px #00000026;
+}
+@media (max-width: 1280px) {
+  .containerBag {
+    grid-template-columns: repeat(6, minmax(100px, 1fr));
+  }
+}
+@media (max-width: 678px) {
+  .containerBag {
+    grid-template-columns: 15px 80px 80px 80px 80px 80px;
+    gap: 5px;
+    padding: 0 5px;
+  }
+}
+.image {
+  width: 100px;
+  height: 100px;
+  margin: 15px 0;
+}
+.titleName {
+  font-size: 20px;
+}
+.buttonScore {
+  width: 30px;
+  height: 30px;
+  margin: 7px;
+  border: 1px solid #f3e9e9;
+  border-radius: 5px;
+  background-color: #d0c6f161;
+  box-shadow: 0 4px 5px rgba(79, 70, 229, 0.4);
+}
+@media (max-width: 768px) {
+  .image {
+    width: 70px;
+    height: 70px;
+  }
+  .titleName {
+    font-size: 14px;
+  }
+  .buttonScore {
+    width: 20px;
+    height: 20px;
+    font-size: 12px;
+  }
+}
+.buttonDelete {
+  width: 100px;
+  height: 50px;
+  padding: 5px 5px;
+  border: 1px solid #f3e9e9;
+  border-radius: 5px;
+  background-color: #d0c6f161;
+  box-shadow: 0 4px 10px rgba(79, 70, 229, 0.4);
+  font-size: 16px;
+}
+@media (max-width: 678px) {
+  .buttonDelete {
+    width: 70px;
+    height: 40px;
+    font-size: 12px;
+  }
+}
+.selectedItems {
+  margin-bottom: 20px;
+}
+.totalPrice {
+  margin-bottom: 20px;
+}
+.liqPay {
+  margin: 20px;
+}
+.prise {
+  font-size: 18px;
+}
+@media (max-width: 768px) {
+  .prise {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,54 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.title {
+  font-size: 42px;
+  margin-bottom: 20px;
+  margin-top: 30px;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.input {
+  margin: 25px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 2px solid;
+  border-color: rgb(151, 109, 174);
+  width: 450px;
+  height: 50px;
+  box-shadow: 0 4px 10px rgba(79, 70, 229, 0.4);
+  border: none;
+}
+.input:focus {
+  outline: none;
+  border-color: rgb(36, 129, 79);
+}
+.button {
+  width: 150px;
+  height: 50px;
+  background-color: rgb(97 27 138 / 32%);
+  font-family: "Poppins", sans-serif;
+  padding: 8px 10px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(79, 70, 229, 0.4);
+  border: none;
+  color: azure;
+  margin-top: 10px;
+  margin-top: 25px;
+  margin: 10px auto;
+}
+.button:hover {
+  background-color: rgba(154, 32, 225, 0.32);
+  transition: background-color 0.5s ease;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(67, 56, 202, 0.5);
+  color: rgb(249, 251, 251);
+}

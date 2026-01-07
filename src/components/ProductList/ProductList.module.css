@@ -1,0 +1,52 @@
+.title {
+  margin: 20px 0;
+  font-size: 44px;
+}
+.container {
+  display: grid;
+  grid-template-columns: 400px 400px 400px;
+  gap: 20px;
+}
+.item {
+  border: 5px solid white;
+  border-radius: 15px;
+}
+.img {
+  width: 400px;
+  height: 350px;
+  border-radius: 15px;
+}
+.titles {
+  font-size: 24px;
+  margin: 15px 0;
+}
+.text {
+  white-space: pre-line;
+  text-align: start;
+  padding: 10px;
+}
+.buttonContainer {
+  display: flex;
+  gap: 10px;
+}
+.button {
+  width: 150px;
+  height: 50px;
+  background-color: rgb(97 27 138 / 32%);
+  font-family: "Poppins", sans-serif;
+  padding: 8px 10px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(79, 70, 229, 0.4);
+  border: none;
+  color: azure;
+  margin: 10px auto;
+}
+.button:hover {
+  background-color: rgba(154, 32, 225, 0.32);
+  transition: background-color 0.5s ease;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(67, 56, 202, 0.5);
+  color: rgb(249, 251, 251);
+}
